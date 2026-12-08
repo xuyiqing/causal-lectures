@@ -17,5 +17,5 @@ class_date,lecture,title,release,slides,worksheet,note
 2027-03-04,,Midterm 2 (80 minutes),,,,exam
 2027-03-04,6.4,Synthetic control and factor models,,lectures/_handouts/lec6_4_handout.pdf,worksheet/tex/ws6_4.pdf,
 2027-03-11,,Presentations,,,,exam
-,2.5,"Validity, ethics and pre-registration",hold,lectures/_handouts/lec2_5_handout.pdf,worksheet/tex/ws2_5.pdf,backup
-,3.4,Sensitivity analysis,hold,lectures/_handouts/lec3_4_handout.pdf,worksheet/tex/ws3_4.pdf,backup
+,2.5,"Validity, ethics and pre-registration",hold,lectures/_backup_lec/_handouts/lec2_5_handout.pdf,worksheet/tex/ws2_5.pdf,backup
+,3.4,Sensitivity analysis,hold,lectures/_backup_lec/_handouts/lec3_4_handout.pdf,worksheet/tex/ws3_4.pdf,backup
