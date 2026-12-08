@@ -6,16 +6,16 @@ class_date,lecture,title,release,slides,worksheet,note
 2027-01-21,3.1,"Identification, subclassification and matching",,lectures/_handouts/lec3_1_handout.pdf,worksheet/tex/ws3_1.pdf,
 2027-01-21,3.2,"Propensity score, overlap and weighting",,lectures/_handouts/lec3_2_handout.pdf,worksheet/tex/ws3_2.pdf,
 2027-01-28,3.3,"Regression, doubly robust estimation, falsification tests",,lectures/_handouts/lec3_3_handout.pdf,worksheet/tex/ws3_3.pdf,
+2027-01-28,3.4,Sensitivity analysis,,lectures/_handouts/lec3_4_handout.pdf,worksheet/tex/ws3_4.pdf,
 2027-02-04,,Midterm 1 (80 minutes),,,,exam
 2027-02-04,4.1,IV in the linear model: endogeneity and two-stage least squares,,lectures/_handouts/lec4_1_handout.pdf,worksheet/tex/ws4_1.pdf,
-2027-02-11,4.2,"IV with heterogeneous effects: LATE, exclusion, weak instruments",,lectures/_handouts/lec4_2_handout.pdf,worksheet/tex/ws4_2.pdf,
+2027-02-11,4.2,IV in practice: exclusion and weak instruments,,lectures/_handouts/lec4_2_handout.pdf,worksheet/tex/ws4_2.pdf,
+2027-02-11,4.3,LATE: IV with heterogeneous effects,,lectures/_handouts/lec4_3_handout.pdf,worksheet/tex/ws4_3.pdf,
 2027-02-18,5.1,Sharp regression discontinuity,,lectures/_handouts/lec5_1_handout.pdf,worksheet/tex/ws5_1.pdf,
 2027-02-18,5.2,Validity checks and fuzzy regression discontinuity,,lectures/_handouts/lec5_2_handout.pdf,worksheet/tex/ws5_2.pdf,
-2027-02-25,6.1,Difference-in-differences,,lectures/_handouts/lec6_1_handout.pdf,worksheet/tex/ws6_1.pdf,
-2027-02-25,6.2,"Staggered adoption, TWFE problems and event studies",,lectures/_handouts/lec6_2_handout.pdf,worksheet/tex/ws6_2.pdf,
-2027-02-25,6.3,Heterogeneity-robust estimators,,lectures/_handouts/lec6_3_handout.pdf,worksheet/tex/ws6_3.pdf,
+2027-02-25,6.1,Difference-in-differences and two-way fixed effects,,lectures/_handouts/lec6_1_handout.pdf,worksheet/tex/ws6_1.pdf,
+2027-02-25,6.2,Modern difference-in-differences,,lectures/_handouts/lec6_2_handout.pdf,worksheet/tex/ws6_2.pdf,
 2027-03-04,,Midterm 2 (80 minutes),,,,exam
-2027-03-04,6.4,Synthetic control and factor models,,lectures/_handouts/lec6_4_handout.pdf,worksheet/tex/ws6_4.pdf,
+2027-03-04,6.3,Synthetic control and factor models,,lectures/_handouts/lec6_3_handout.pdf,worksheet/tex/ws6_3.pdf,
 2027-03-11,,Presentations,,,,exam
 ,2.5,"Validity, ethics and pre-registration",hold,lectures/_backup_lec/_handouts/lec2_5_handout.pdf,worksheet/tex/ws2_5.pdf,backup
-,3.4,Sensitivity analysis,hold,lectures/_backup_lec/_handouts/lec3_4_handout.pdf,worksheet/tex/ws3_4.pdf,backup

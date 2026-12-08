@@ -41,7 +41,7 @@ Edit these, not the script. All times are Pacific.
 |---|---|
 | `site/lectures.csv` | one row per deck: class date, title, slides, worksheet. The release time is the Sunday before the class unless the `release` column gives another time (`hold` = never) |
 | `site/psets.csv` | empty since 2026-12-07 (problem sets are on Canvas); kept so `release.py` runs unchanged |
-| `site/files.csv` | other files. The syllabus was released on 2026-12-07 |
+| `site/files.csv` | other files with explicit release times: the syllabus (released 2026-12-07) and the nine weekly tutorial sheets (6:00 pm the Sunday before each class, from `tutorials/tex/tutNN.pdf`; added 2026-12-08) |
 
 Change a class date here when it changes in the course's schedule sheet
 (`admin/450b_schedule_27.xlsx` in the course folder).
