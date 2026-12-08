@@ -1,15 +1,15 @@
 class_date,lecture,title,release,slides,worksheet,note
 2027-01-07,1.1,Introduction and potential outcomes,,lectures/_handouts/lec1_1_handout.pdf,worksheet/tex/ws1_1.pdf,
 2027-01-07,2.1,Randomized experiments: identification and inference,,lectures/_handouts/lec2_1_handout.pdf,worksheet/tex/ws2_1.pdf,
-2027-01-14,2.2,Covariates: regression adjustment and blocking,,lectures/_handouts/lec2_2_handout.pdf,worksheet/tex/ws2_2.pdf,
-2027-01-14,2.3,Experiments in practice,,lectures/_handouts/lec2_3_handout.pdf,worksheet/tex/ws2_3.pdf,
-2027-01-21,3.1,"Identification, subclassification and matching",,lectures/_handouts/lec3_1_handout.pdf,worksheet/tex/ws3_1.pdf,
-2027-01-21,3.2,"Propensity score, overlap and weighting",,lectures/_handouts/lec3_2_handout.pdf,worksheet/tex/ws3_2.pdf,
-2027-01-28,3.3,"Regression, doubly robust estimation, falsification tests",,lectures/_handouts/lec3_3_handout.pdf,worksheet/tex/ws3_3.pdf,
-2027-01-28,3.4,Sensitivity analysis,,lectures/_handouts/lec3_4_handout.pdf,worksheet/tex/ws3_4.pdf,
+2027-01-14,2.2,Covariate adjustment,,lectures/_handouts/lec2_2_handout.pdf,worksheet/tex/ws2_2.pdf,
+2027-01-14,2.3,Blocking and power,,lectures/_handouts/lec2_3_handout.pdf,worksheet/tex/ws2_3.pdf,
+2027-01-21,3.1,Identification under selection on observables,,lectures/_handouts/lec3_1_handout.pdf,worksheet/tex/ws3_1.pdf,
+2027-01-21,3.2,Matching,,lectures/_handouts/lec3_2_handout.pdf,worksheet/tex/ws3_2.pdf,
+2027-01-28,3.3,Weighting and balancing,,lectures/_handouts/lec3_3_handout.pdf,worksheet/tex/ws3_3.pdf,
+2027-01-28,3.4,Doubly robust estimation and falsification tests,,lectures/_handouts/lec3_4_handout.pdf,worksheet/tex/ws3_4.pdf,
 2027-02-04,,Midterm 1 (80 minutes),,,,exam
 2027-02-04,4.1,IV in the linear model: endogeneity and two-stage least squares,,lectures/_handouts/lec4_1_handout.pdf,worksheet/tex/ws4_1.pdf,
-2027-02-11,4.2,IV in practice: exclusion and weak instruments,,lectures/_handouts/lec4_2_handout.pdf,worksheet/tex/ws4_2.pdf,
+2027-02-11,4.2,Weak instruments and bias amplification,,lectures/_handouts/lec4_2_handout.pdf,worksheet/tex/ws4_2.pdf,
 2027-02-11,4.3,LATE: IV with heterogeneous effects,,lectures/_handouts/lec4_3_handout.pdf,worksheet/tex/ws4_3.pdf,
 2027-02-18,5.1,Sharp regression discontinuity,,lectures/_handouts/lec5_1_handout.pdf,worksheet/tex/ws5_1.pdf,
 2027-02-18,5.2,Validity checks and fuzzy regression discontinuity,,lectures/_handouts/lec5_2_handout.pdf,worksheet/tex/ws5_2.pdf,
@@ -19,3 +19,4 @@ class_date,lecture,title,release,slides,worksheet,note
 2027-03-04,6.3,Synthetic control and factor models,,lectures/_handouts/lec6_3_handout.pdf,worksheet/tex/ws6_3.pdf,
 2027-03-11,,Presentations,,,,exam
 ,2.5,"Validity, ethics and pre-registration",hold,lectures/_backup_lec/_handouts/lec2_5_handout.pdf,worksheet/tex/ws2_5.pdf,backup
+,3.5,Sensitivity analysis,hold,lectures/_backup_lec/_handouts/lec3_5_handout.pdf,worksheet/tex/ws3_5.pdf,backup
