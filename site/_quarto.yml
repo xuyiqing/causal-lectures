@@ -1,0 +1,24 @@
+project:
+  type: website
+  output-dir: ../docs
+  resources:
+    - .nojekyll
+
+website:
+  title: "POLI 450B: Causal Inference"
+  site-url: https://teaching.yiqingxu.org/causal-lectures/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+  page-footer:
+    left: "Yiqing Xu, Stanford University"
+    right: "Winter 2027"
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    link-external-newwindow: true
+    include-after-body: newtab.html
+    toc: false
+    page-layout: article

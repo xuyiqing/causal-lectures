@@ -1,0 +1,18 @@
+---
+title: "POLI 450B: Political Methodology II (Causal Inference)"
+subtitle: "Yiqing Xu, Stanford University"
+---
+
+This is the website of POLI 450B in Winter 2027, the second course in Stanford's political science
+PhD methods sequence. The course covers potential outcomes, randomized experiments, selection on
+observables, instrumental variables, regression discontinuity, difference-in-differences, and
+synthetic control. For each research design, we ask what we want to know, which assumptions let the
+data answer it, and how to estimate the answer and its uncertainty.
+
+Class meets on Thursdays, 1:30--4:20 pm, from January 7 to March 11, 2027. Tutorials meet on Fridays,
+10:00--11:50 am.
+
+{{< include _syllabus.md >}}
+
+The slides, worksheets and tutorial questions for each class will be posted here on the Sunday night
+before it. Problem sets, their data and their solutions are on Canvas.
